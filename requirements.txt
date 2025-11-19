@@ -1,0 +1,10 @@
+Flask==1.1.4
+Flask-SQLAlchemy==2.5.1
+SQLAlchemy==1.4.46
+pg8000==1.30.4
+requests==2.31.0
+Werkzeug==0.16.1
+MarkupSafe==1.1.1
+Jinja2==2.11.3
+click==7.1.2
+itsdangerous==1.1.0

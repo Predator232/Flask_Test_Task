@@ -1,0 +1,12 @@
+SELECT
+    gv.uid,
+    gv.number,
+    ogv.uid,
+    ogv.object,
+    gvxo.detection_datetime
+FROM ob.gross_violation gv
+JOIN ob.gross_violation_x_object gvxo ON gv.uid = gvxo.gross_violation_uid
+JOIN ob.object_gv ogv ON gvxo.object_gv_uid = ogv.uid
+WHERE gv.uid = 1
+    AND gvxo.detection_datetime > TIMESTAMP '2025-01-01 00:00:00'
+ORDER BY gvxo.detection_datetime DESC;
